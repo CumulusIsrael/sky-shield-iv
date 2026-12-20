@@ -1,0 +1,7 @@
+# Created on each player's PC by the game
+highscore.txt
+settings.json
+
+# Python cache
+__pycache__/
+*.pyc
